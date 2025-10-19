@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="stylesheet" href="./css/bootstrap.min.css">
+    <link rel="stylesheet" href="./css/style.css">
+</head>
+<body>
+
+     <div class="container text-center mt-5">
+    <h1 class="mb-3 title">Bookmarker</h1>
+    <hr>
+    <h4 class="text-success mb-4">
+       Bookmark your favorite sites 
+    </h4>
+
+    <div class="form-container p-4 rounded">
+      <form id="bookmarkForm">
+        <div class="mb-3 text-start">
+          <label for="siteName" class="form-label fw-bold">
+            <i class="fa-solid fa-floppy-disk me-2"></i>Site Name
+          </label>
+          <input type="text" class="form-control" id="siteName" placeholder="Bookmark Name" required>
+        </div>
+
+        <div class="mb-3 text-start">
+          <label for="siteURL" class="form-label fw-bold">
+            <i class="fa-solid fa-link me-2"></i>Site URL
+          </label>
+          <input type="url" class="form-control" id="siteURL" placeholder="Website URL" required>
+        </div>
+
+        <button type="submit" class="btn btn-danger px-5">Submit</button>
+      </form>
+    </div>
+     <hr>
+
+    <table class="table mt-4 text-center align-middle">
+      <thead>
+        <tr>
+          <th>Index</th>
+          <th>Website Name</th>
+          <th>Visit</th>
+          <th>Delete</th>
+        </tr>
+      </thead>
+      <tbody id="bookmarkList"></tbody>
+    </table>
+  </div>
+
+    <script src="./js/js/bootstrap.bundle.min.js"></script>
+    <script src="./js/js/index.js"></script>
+</body>
+</html>
